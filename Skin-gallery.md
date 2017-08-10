@@ -1,3 +1,7 @@
+##### Table of Contents  
+[Stock skins](#headers)  
+[User-created skins](#emphasis)  
+<a name="headers"/>
 ## Stock skins
 #### Another Vista-Like
 ![Another Vista-Like](http://i.imgur.com/mmmBLQl.png)
