@@ -1,6 +1,6 @@
 ##### Table of Contents  
-[Stock skins](#headers)  
-[User-created skins](#emphasis)  
+[Stock skins](#stock-skins)  
+[User-created skins](#user-created-skins)  
 <a name="headers"/>
 ## Stock skins
 #### Another Vista-Like
