@@ -1,4 +1,4 @@
-# foo_title [![version][version-badge]][CHANGELOG]
+# foo_title
 ![alt text](https://i.imgur.com/KskthTl.png)  
 foobar2000 component
 
@@ -26,6 +26,3 @@ See [>>gallery<<](https://github.com/TheQwertiest/foo_title/wiki/Skin-gallery) f
 ## Credits
 [Quiark](https://github.com/Quiark): original component.  
 [LepkoQQ](https://github.com/LepkoQQ): further improvements on the original component.
-
-[CHANGELOG]: ./CHANGELOG.md
-[version-badge]: https://img.shields.io/badge/version-1.0.4-blue.svg
