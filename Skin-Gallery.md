@@ -1,8 +1,8 @@
 Here is a gallery showing off foo_title with different skins applied.
 
 ##### Table of Contents
-[Stock skins](#stock-skins)  
-[User-created skins](#user-created-skins)  
+- [Stock skins](#stock-skins)  
+- [User-created skins](#user-created-skins)  
 <a name="headers"/>
 ## Stock skins
 #### Another Vista-Like
